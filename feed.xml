@@ -6,19 +6,7 @@
     <description>Full-text feed generated via Headless Chrome.</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 08 Dec 2026 01:43:33 +0000</lastBuildDate>
-    <item>
-      <title>More than 29,000 Canadians Died Waiting for Medical Care Last Year</title>
-      <link>https://www.nationalreview.com/corner/more-than-29-000-canadians-died-waiting-for-medical-care-last-year</link>
-      <description>With the left swooning over “Medicare (really Medicaid) for All,” it is always worthwhile to see how “free health care” works in the real world. Canada — deemed by these folk as the summum bonum of universal coverage — is a rolling disaster. The think tank SecondStreet.org has released its annual “D...</description>
-      <content:encoded><![CDATA[<p><img src="https://www.nationalreview.com/images/scms/yu68q2re/production/909ba5806eb3cadaa84996a25fdd3749881386a4-2057x1200.jpg?w=600" style="max-width:100%; height:auto;" /></p><div><html><body><div><div class="article-text-scale flex flex-col gap-6 article-body article-content"><p class="body-lg-regular">With the left swooning over “Medicare (really Medicaid) for All,” it is always worthwhile to see how “free health care” works in the real world. Canada — deemed by these folk as the summum bonum of universal coverage — is a rolling disaster. </p><p class="body-lg-regular">The think tank SecondStreet.org has released its annual “Died on Waiting List” report showing that “free” can be a synonym for “inaccessible.” <a class="underline underline-offset-2" target="_blank" rel="noopener noreferrer" href="https://secondstreet.org/2026/11/25/died-on-a-waiting-list-2026-report/">From the press release</a>:</p></div></div></body></html></div>]]></content:encoded>
-      <guid isPermaLink="false">https://www.nationalreview.com/?p=a54b7334-4e75-4717-a659-678ada4461ae</guid>
-      <enclosure url="https://www.nationalreview.com/images/scms/yu68q2re/production/909ba5806eb3cadaa84996a25fdd3749881386a4-2057x1200.jpg?w=600" length="0" type="image/jpeg"/>
-      <pubDate>Thu, 26 Nov 2026 02:00:58 +0000</pubDate>
-      <media:group>
-        <media:thumbnail url="https://www.nationalreview.com/images/scms/yu68q2re/production/909ba5806eb3cadaa84996a25fdd3749881386a4-2057x1200.jpg?w=600"/>
-      </media:group>
-    </item>
+    <lastBuildDate>Tue, 08 Dec 2026 17:59:09 +0000</lastBuildDate>
     <item>
       <title>Bioethicist Calls for MDs to Help Suicidal Teens Starve Themselves to Death</title>
       <link>https://www.nationalreview.com/corner/bioethicist-calls-for-mds-to-help-suicidal-teens-starve-themselves-to-death</link>
@@ -65,6 +53,18 @@
       <pubDate>Sun, 06 Dec 2026 12:36:06 +0000</pubDate>
       <media:group>
         <media:thumbnail url="https://www.nationalreview.com/images/scms/yu68q2re/production/e2b4b0fe825b4bc75a635ab40a980fcc077ae5da-2057x1200.jpg?w=600"/>
+      </media:group>
+    </item>
+    <item>
+      <title>Time Limits for Experimenting on Human Embryos to Be Extended</title>
+      <link>https://www.nationalreview.com/corner/time-limits-for-experimenting-on-human-embryos-to-be-extended</link>
+      <description>Back in the great embryonic stem cell debate of the early 2000s, Big Biotech assuaged public anxiety about experimenting on nascent human life by instituting what is known as the “14-Day Rule,” which required embryos to be destroyed after that time to prevent the development of differentiated tissue...</description>
+      <content:encoded><![CDATA[<p><img src="https://www.nationalreview.com/images/scms/yu68q2re/production/805348d55bb8bb94e96f525370a6922baf96e8c4-2057x1200.jpg?w=600" style="max-width:100%; height:auto;" /></p><div><html><body><div><div class="article-text-scale flex flex-col gap-6 article-body article-content"><p class="body-lg-regular">Back in the great embryonic stem cell debate of the early 2000s, Big Biotech assuaged public anxiety about experimenting on nascent human life by instituting what is known as the “<mark class="bg-bg-base-secondary rounded-xs px-0.5 text-inherit box-decoration-clone"><span role="button" tabindex="0" aria-label="See what National Review has written about 14-Day Rule" class="focus-ring cursor-pointer underline decoration-dotted underline-offset-4" type="button" aria-haspopup="dialog" aria-expanded="false" data-state="closed">14-Day Rule</span></mark>,” which required embryos to be destroyed after that time to prevent the development of differentiated tissues, particularly nerve cells. </p><p class="body-lg-regular">Cynic that I am, I responded that the 14-Day Rule was enacted only because embryos couldn’t be maintained longer than that anyway, so the scientists weren’t really limiting themselves. I also suggested that once embryos could be kept going for more than two weeks, the rule would be vaporized. </p></div></div></body></html></div>]]></content:encoded>
+      <guid isPermaLink="false">https://www.nationalreview.com/?p=0b570b21-329a-4803-bc5c-f8a59e97a779</guid>
+      <enclosure url="https://www.nationalreview.com/images/scms/yu68q2re/production/805348d55bb8bb94e96f525370a6922baf96e8c4-2057x1200.jpg?w=600" length="0" type="image/jpeg"/>
+      <pubDate>Tue, 08 Dec 2026 06:41:18 +0000</pubDate>
+      <media:group>
+        <media:thumbnail url="https://www.nationalreview.com/images/scms/yu68q2re/production/805348d55bb8bb94e96f525370a6922baf96e8c4-2057x1200.jpg?w=600"/>
       </media:group>
     </item>
   </channel>
