@@ -6,19 +6,7 @@
     <description>Full-text feed generated via Headless Chrome.</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Thu, 31 Dec 2026 05:51:07 +0000</lastBuildDate>
-    <item>
-      <title>The U.S. Dare Not Follow Germany into ‘Presumed Consent’ for Organ Donation</title>
-      <link>https://www.nationalreview.com/corner/the-u-s-dare-not-follow-germany-into-presumed-consent-for-organ-donation</link>
-      <description>The drive to increase the number of available organs for transplant is pushing ethical boundaries. One such stretch is a protocol first instituted in East Germany in 1975 known as presumed consent. Under this system, everyone is deemed a potential organ donor unless they explicitly “opt out” — as op...</description>
-      <content:encoded><![CDATA[<p><img src="https://www.nationalreview.com/images/scms/yu68q2re/production/370c6726baf05d86459aea72d267b00448ecc040-2057x1200.jpg?w=600" style="max-width:100%; height:auto;" /></p><div><html><body><div><div class="article-text-scale flex flex-col gap-6 article-body article-content"><p class="body-lg-regular">The drive to increase the number of available organs for transplant is pushing ethical boundaries. One such stretch is a protocol first instituted in <a class="underline underline-offset-2" target="_blank" rel="noopener noreferrer" href="https://pubmed.ncbi.nlm.nih.gov/24195333/">East Germany in 1975</a> known as presumed consent. Under this system, everyone is deemed a potential organ donor unless they explicitly “opt out” — as opposed to our current system of donors explicitly opting in. </p><p class="body-lg-regular">Germany just opted in to this “opt-out” approach starting in 2030. <a class="underline underline-offset-2" target="_blank" rel="noopener noreferrer" href="https://www.euronews.com/2026/12/09/germany-approves-opt-out-system-for-organ-donation-from-2030">From the <em>Euronews</em> story</a>: </p></div></div></body></html></div>]]></content:encoded>
-      <guid isPermaLink="false">https://www.nationalreview.com/?p=4bf8ca69-a36c-4d9d-8798-a04860883fe4</guid>
-      <enclosure url="https://www.nationalreview.com/images/scms/yu68q2re/production/370c6726baf05d86459aea72d267b00448ecc040-2057x1200.jpg?w=600" length="0" type="image/jpeg"/>
-      <pubDate>Sat, 12 Dec 2026 20:46:41 +0000</pubDate>
-      <media:group>
-        <media:thumbnail url="https://www.nationalreview.com/images/scms/yu68q2re/production/370c6726baf05d86459aea72d267b00448ecc040-2057x1200.jpg?w=600"/>
-      </media:group>
-    </item>
+    <lastBuildDate>Thu, 31 Dec 2026 14:12:44 +0000</lastBuildDate>
     <item>
       <title>The Push Starts for AI-Assisted Suicide</title>
       <link>https://www.nationalreview.com/corner/the-push-starts-for-ai-assisted-suicide</link>
@@ -65,6 +53,18 @@
       <pubDate>Mon, 28 Dec 2026 21:09:29 +0000</pubDate>
       <media:group>
         <media:thumbnail url="https://www.nationalreview.com/images/scms/yu68q2re/production/c5f21331a8da8af7383c2e76526232043d1649cd-2057x1200.jpg?w=600"/>
+      </media:group>
+    </item>
+    <item>
+      <title>Impoverished Indian Farmers Ask to Be Euthanized: Why Not?</title>
+      <link>https://www.nationalreview.com/corner/impoverished-indian-farmers-ask-to-be-euthanized-why-not</link>
+      <description>Sixty-six farmers in India are in such dire financial straights that they have asked to be euthanized to alleviate their unbearable suffering. From the Indian Express story:I suspect this request is more akin to a hunger strike as a pressure tactic than a sincere desire to be killed. But it got me t...</description>
+      <content:encoded><![CDATA[<p><img src="https://www.nationalreview.com/images/scms/yu68q2re/production/766fb7cd4597d61215b8db99ba90e9df428decb9-2057x1200.jpg?w=600" style="max-width:100%; height:auto;" /></p><div><html><body><div><div class="article-text-scale flex flex-col gap-6 article-body article-content"><p class="body-lg-regular">Sixty-six farmers in India are in such dire financial straights that they have asked to be euthanized to alleviate their unbearable suffering. <a class="underline underline-offset-2" target="_blank" rel="noopener noreferrer" href="https://indianexpress.com/article/cities/mumbai/maharashtra-drought-farmers-debt-drying-crops-water-shortage-euthanasia-fadnavis-11026108/">From the <em>Indian Express</em> story</a>:</p><p class="body-lg-regular">I suspect this request is more akin to a hunger strike as a pressure tactic than a sincere desire to be killed. But it got me to thinking: If these farmers are serious — in a world that increasingly embraces euthanasia as a splendid answer to human suffering — what bases are there to refuse?</p></div></div></body></html></div>]]></content:encoded>
+      <guid isPermaLink="false">https://www.nationalreview.com/?p=9567b363-5fa8-4fa4-9db1-0bead248514d</guid>
+      <enclosure url="https://www.nationalreview.com/images/scms/yu68q2re/production/766fb7cd4597d61215b8db99ba90e9df428decb9-2057x1200.jpg?w=600" length="0" type="image/jpeg"/>
+      <pubDate>Thu, 31 Dec 2026 14:01:37 +0000</pubDate>
+      <media:group>
+        <media:thumbnail url="https://www.nationalreview.com/images/scms/yu68q2re/production/766fb7cd4597d61215b8db99ba90e9df428decb9-2057x1200.jpg?w=600"/>
       </media:group>
     </item>
   </channel>
